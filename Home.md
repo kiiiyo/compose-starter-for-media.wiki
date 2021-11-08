@@ -3,7 +3,7 @@ Welcome to the starter-template-for-media wiki!
 
 ## Release
 
-- [Starter Template for Media](https://starter-template-for-media.vercel.app/) Application
+- [Starter Template for Media](https://stm-app.vercel.app/) 
 - [Storybook](https://stm-storybook.vercel.app/)
 
 ## CI 
