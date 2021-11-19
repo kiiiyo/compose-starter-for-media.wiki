@@ -8,10 +8,11 @@ Tailwind CSS 関連の情報を以下にまとめる
 
 ### Example UI
 
+- [Meraki UI Tailwindcss Components](https://merakiui.com/)
+- [TailwindTemplates](https://tailwindtemplates.io/)
 
 
 ### 参考サイト
 
 - [Tailwind CSS Cheat Sheet](https://nerdcave.com/tailwind-cheat-sheet)
-
 - [【Tailwind CSS】おすすめ便利サイト10選](https://shuu1104.com/2021/04/2746/)
