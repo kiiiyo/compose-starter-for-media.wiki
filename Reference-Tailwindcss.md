@@ -10,7 +10,8 @@ Tailwind CSS 関連の情報を以下にまとめる
 
 - [Meraki UI Tailwindcss Components](https://merakiui.com/)
 - [TailwindTemplates](https://tailwindtemplates.io/)
-
+- [Tailwind UI](https://tailwindui.com/)
+- [Tailwind Components](https://tailwindcomponents.com/)
 
 ### 参考サイト
 
