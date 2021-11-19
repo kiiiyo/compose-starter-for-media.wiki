@@ -2,7 +2,9 @@
 
 Next.js 関連の情報を以下にまとめる
 
-## List
+## Index
+
+### 参考サイト
 
 - [入門者は基礎からしっかり理解Next.jsの基本(React)](https://reffect.co.jp/react/next-js)
 - [Next.jsでページ共通の処理をする（useEffectを使う例）](https://zenn.dev/catnose99/articles/2169dae14b58b6)
