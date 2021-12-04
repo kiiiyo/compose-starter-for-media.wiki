@@ -9,16 +9,19 @@ ContentfulサービスとAlgoliaサービスの接続方法について以下に
 
 ## Algolia
 
-- 1. Algolia にて利用するアプリケーションを作成する
-- 2. 作成したアプリケーションの以下のAPIキーを準備する
+1. Algolia にて利用するアプリケーションを作成する
+2. 作成したアプリケーションの以下のAPIキーを準備する
   - `Application ID`
   - `Admin API Key`
 
 ## Contentful
 
-- 1. Contentful にて利用するスペースを作成する
-- 2. メニューから Settings > webhookを選択
-- 3. webhook ページの WEBHOOK TEMPLATES > See all 18 Templates から Algoliaを選択する
+1. Contentful にて利用するスペースを作成する
+2. メニューから Settings > webhookを選択
+3. webhook ページの WEBHOOK TEMPLATES > See all 18 Templates から Algoliaを選択する
+  - `Algolia Application ID` に Algoliaの`Application ID`を指定
+  - `Index name` に Contentfulの `content type`のモデル名称を指定
+  - `API Key` に Algoliaの `Admin API Key` を指定
 
 
 ## Note
