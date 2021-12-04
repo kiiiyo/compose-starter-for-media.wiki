@@ -2,11 +2,11 @@
 
 Data modelに関する情報を以下に記載します。
 
-###
+## Article
 
 | Property Name | Type |Description|
 |---|---|---|
-|---|---|---|
+|Title|String|---|
 
 
 ## Reference
