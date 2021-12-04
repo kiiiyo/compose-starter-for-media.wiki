@@ -7,6 +7,7 @@ Next.js 関連の情報を以下にまとめる
 ### Github
 
 - [nextjs-contentful-blog-starter](https://github.com/whitep4nth3r/nextjs-contentful-blog-starter)
+- [compose-starter-helpcenter-nextjs](https://github.com/contentful/compose-starter-helpcenter-nextjs)
 
 ### Blog
 - [入門者は基礎からしっかり理解Next.jsの基本(React)](https://reffect.co.jp/react/next-js)
