@@ -16,7 +16,22 @@ ContentfulサービスとAlgoliaサービスの接続方法について以下に
 
 ## Contentful
 
-1. Contentful にて利用するスペースを作成する
+### スペースの作成
+
+- Contentful にて利用するスペースを任意の名称にて作成する
+
+### Localesを変更する
+
+初期設定ではLocalesがUSのため日本語利用の場合、Japanese(ja)を選択する
+
+### Content modelの定義
+
+Content modelを定義する、今回は記事を想定するため以下としました。
+- Name: `article`
+- Api Identifier: `article`
+
+### Webhookの設定
+
 2. メニューから Settings > webhookを選択
 3. webhook ページの WEBHOOK TEMPLATES > See all 18 Templates から Algoliaを選択する
   - `Algolia Application ID` に Algoliaの`Application ID`を指定
