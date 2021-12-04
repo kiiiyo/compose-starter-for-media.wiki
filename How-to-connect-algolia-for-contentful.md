@@ -32,8 +32,8 @@ Content modelを定義する、今回は記事を想定するため以下とし�
 
 ### Webhookの設定
 
-2. メニューから Settings > webhookを選択
-3. webhook ページの WEBHOOK TEMPLATES > See all 18 Templates から Algoliaを選択する
+1. メニューから Settings > webhookを選択
+2. webhook ページの WEBHOOK TEMPLATES > See all 18 Templates から Algoliaを選択する
   - `Algolia Application ID` に Algoliaの`Application ID`を指定
   - `Index name` に Contentfulの `content type`のモデル名称を指定
   - `API Key` に Algoliaの `Admin API Key` を指定
