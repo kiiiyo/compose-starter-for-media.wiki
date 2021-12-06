@@ -9,9 +9,20 @@
 
 ### Localesの設定
 
+- Settings > 
+
 ### Environmentsの設定
+
+- `.env`の`CONTENTFUL_ENVIRONMENT`: に Environment IDの値を設定する
 
 ### API Keysの確認
 
+- `.env`の `CONTENTFUL_SPACE_ID`:
+- `.env`の `CONTENTFUL_DELIVERY_ACCESS_TOKEN`:
+:
 
 ### Management API tokenの発行
+
+- `.env`の `CONTENTFUL_MANAGEMENT_API_ACCESS_TOKEN`:
+
+
