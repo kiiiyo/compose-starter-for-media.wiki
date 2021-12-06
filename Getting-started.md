@@ -6,6 +6,7 @@
 - Environmentsの確認
 - API Keysの確認
 - Management API tokenの発行
+- 型の定義ファイルを作成する
 
 ### Localesの設定
 
@@ -25,4 +26,4 @@
 
 - `.env`の `CONTENTFUL_MANAGEMENT_API_ACCESS_TOKEN`:
 
-
+### 型の定義ファイルを作成する
