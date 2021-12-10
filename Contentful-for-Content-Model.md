@@ -24,14 +24,14 @@ Contentful の Content Model の設定方法を以下に記載します。
 
 ### Fields
 
-|Name|Field ID| Field Type| Description|
+|Field Type|Field Name|Field ID| Description|
 |---|---|---|---|
-|Title|`title`|---|---|
-|Slug|`slug`|---|---|
-|Description|`description`|---|---|
-|Content|`content`|---|---|
-|Image|`image`|---|---|
-|Image|`image`|---|---|
+|---|Title|`title`|---|
+|---|Slug|`slug`|---|
+|---|Description|`description`|---|
+|---|Content|`content`|---|
+|---|Image|`image`|---|
+|---|Image|`image`|---|
 
 #### Title
 
