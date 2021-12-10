@@ -66,6 +66,7 @@ Contentful の Content Model の設定方法を以下に記載します。
 
 - Reference Type: `One reference`
 - Validation
+   - Required field : `true`
    - Accept only specified entry type: `Author`
 - Appearance
    - Show "Create new entries": `No`
@@ -75,6 +76,7 @@ Contentful の Content Model の設定方法を以下に記載します。
 
 - Reference Type: `One reference`
 - Validation
+   - Required field : `true`
    - Accept only specified entry type: `Category`
 - Appearance
    - Show "Create new entries": `No`
@@ -84,6 +86,7 @@ Contentful の Content Model の設定方法を以下に記載します。
 
 - Reference Type: `Many references`
 - Validation
+   - Required field : `false`
    - Accept only specified entry type: `Tag`
 - Appearance
    - Show "Create new entries": `No`
