@@ -6,7 +6,9 @@
 2. Environmentsの確認
 3. API Keysの確認
 4. Management API tokenの発行
-5. 型の定義ファイルを作成する
+5. Content Modelの作成
+6. Algolia との連携
+7. 型の定義ファイルを作成する
 
 ### Localesの設定
 
