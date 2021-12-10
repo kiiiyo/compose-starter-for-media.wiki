@@ -10,11 +10,15 @@
 
 ### Localesの設定
 
-- Settings > 
+- Settings > Locales に移動する
+- Default locale を `Japanese(ja)` をする
+
 
 ### Environmentsの設定
 
-- `.env`の`CONTENTFUL_ENVIRONMENT`: に Environment IDの値を設定する
+- Settings > Environments に移動する
+- Environment ID を確認する(デフォルトはmasterが設定されています。)
+- `.env`の`NEXT_PUBLIC_CONTENTFUL_ENVIRONMENT`: に Environment IDの値を設定する
 
 ### API Keysの確認
 
