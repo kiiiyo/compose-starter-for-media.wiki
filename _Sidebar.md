@@ -2,7 +2,7 @@
 
 ## Product
 
-## [Reference](https://github.com/kiiiyo/starter-template-for-media/wiki/Reference)
+## Reference
 
 - [Next.js]()
 - [Next.js]()
