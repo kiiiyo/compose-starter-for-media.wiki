@@ -27,8 +27,8 @@ ContentfulサービスとAlgoliaサービスの接続方法について以下に
 ### Content modelの定義
 
 Content modelを定義する、今回は記事を想定するため以下としました。
-- Name: `article`
-- Api Identifier: `article`
+- Name: `Post`
+- Api Identifier: `post`
 
 ### Webhookの設定
 
@@ -37,7 +37,12 @@ Content modelを定義する、今回は記事を想定するため以下とし�
   - `Algolia Application ID` に Algoliaの`Application ID`を指定
   - `Index name` に Contentfulの `content type`のモデル名称を指定
   - `API Key` に Algoliaの `Admin API Key` を指定
-
+3. Webhook: Algolia - Index entries
+  - Webhook settings > Filters > Add filter
+    - Content Type ID > Equal > `post`
+4. Webhook: Algolia - Delete unpublished entries
+  - Webhook settings > Filters > Add filter
+    - Content Type ID > Equal > `post`
 
 ## Note
 
