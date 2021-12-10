@@ -164,10 +164,20 @@ Contentful の Content Model の設定方法を以下に記載します。
 
 投稿者を管理するContent Modelです。
 
+### Model Type
 
-### Settings
-
-- `Name`: `Author`
-- `Api Identifier`: `author`
+- Name: `Author`
+- Api Identifier: `author`
 
 ### Fields
+
+|Field Type|Field Name|Field ID| Description|
+|---|---|---|---|
+|Text(Short)|Name|`name`|---|
+
+### Field Settings
+
+#### Name
+
+- Validation
+   - Required field : `true`
