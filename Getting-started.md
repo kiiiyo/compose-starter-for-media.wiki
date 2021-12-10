@@ -10,20 +10,21 @@
 
 ### Localesの設定
 
-- Settings > Locales に移動する
-- Default locale を `Japanese(ja)` をする
+- メニューの Settings > Locales に移動する
+- Default locale を `Japanese(ja)` に設定する
 
 
 ### Environmentsの設定
 
-- Settings > Environments に移動する
+- メニューの Settings > Environments に移動する
 - Environment ID を確認する(デフォルトはmasterが設定されています。)
-- `.env`の`NEXT_PUBLIC_CONTENTFUL_ENVIRONMENT`: に Environment IDの値を設定する
+- `環境変数(.env等)`に`NEXT_PUBLIC_CONTENTFUL_ENVIRONMENT`: に Environment IDの値を設定する
 
 ### API Keysの確認
 
-- `.env`の `CONTENTFUL_SPACE_ID`:
-- `.env`の `CONTENTFUL_DELIVERY_ACCESS_TOKEN`:
+- メニューの Settings > API Keys に移動する
+- `.env`の `NEXT_PUBLIC_CONTENTFUL_SPACE_ID`:
+- `.env`の `NEXT_PUBLIC_CONTENTFUL_DELIVERY_ACCESS_TOKEN`:
 :
 
 ### Management API tokenの発行
