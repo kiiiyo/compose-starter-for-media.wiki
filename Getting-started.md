@@ -18,14 +18,13 @@
 
 - メニューの Settings > Environments に移動する
 - Environment ID を確認する(デフォルトはmasterが設定されています。)
-- `環境変数(.env等)`に`NEXT_PUBLIC_CONTENTFUL_ENVIRONMENT`: に Environment IDの値を設定する
+- `環境変数(.env等)`に`NEXT_PUBLIC_CONTENTFUL_ENVIRONMENT` として `Environment ID`の値を設定する
 
 ### API Keysの確認
 
 - メニューの Settings > API Keys に移動する
-- `.env`の `NEXT_PUBLIC_CONTENTFUL_SPACE_ID`:
-- `.env`の `NEXT_PUBLIC_CONTENTFUL_DELIVERY_ACCESS_TOKEN`:
-:
+- `環境変数(.env等)`に`NEXT_PUBLIC_CONTENTFUL_SPACE_ID` として `Space ID`の値を設定する
+- `環境変数(.env等)`に`NEXT_PUBLIC_DELIVERY_ACCESS_TOKEN` として `Content Delivery API - access token`の値を設定する
 
 ### Management API tokenの発行
 
