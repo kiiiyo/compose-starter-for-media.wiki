@@ -38,55 +38,56 @@ Contentful の Content Model の設定方法を以下に記載します。
 ### Field Settings
 
 #### Title
+
 - Validation
- - Required field : `true`
+   - Required field : `true`
 
 #### Slug
+
 - Validation
- - Required field : `true`
+   - Required field : `true`
 
 #### Description
 
 - Validation
- - Required field : `false`
+   - Required field : `false`
 
 #### Content
 
-
 - Validation
- - Required field : `false`
+   - Required field : `false`
 
 #### image
 
 - Validation
- - Required field : `false`
+   - Required field : `false`
 
 #### Authors
 
 - Reference Type: `One reference`
 - Validation
-  - Accept only specified entry type: `Author`
+   - Accept only specified entry type: `Author`
 - Appearance
-  - Show "Create new entries": `No`
-  - Show "Link existing entries": `Yes`
+   - Show "Create new entries": `No`
+   - Show "Link existing entries": `Yes`
 
 #### Categories
 
 - Reference Type: `One reference`
 - Validation
-  - Accept only specified entry type: `Category`
+   - Accept only specified entry type: `Category`
 - Appearance
-  - Show "Create new entries": `No`
-  - Show "Link existing entries": `Yes`
+   - Show "Create new entries": `No`
+   - Show "Link existing entries": `Yes`
 
 #### Tags
 
 - Reference Type: `Many references`
 - Validation
-  - Accept only specified entry type: `Tag`
+   - Accept only specified entry type: `Tag`
 - Appearance
-  - Show "Create new entries": `No`
-  - Show "Link existing entries": `Yes`
+   - Show "Create new entries": `No`
+   - Show "Link existing entries": `Yes`
 
 ## Category
 
