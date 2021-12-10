@@ -37,6 +37,27 @@ Contentful の Content Model の設定方法を以下に記載します。
 
 #### Title
 
+#### Authors
+
+- Settings
+  - `One reference`
+
+#### Categories
+
+- Reference Type
+  - `One reference`
+- Validation
+  - Accept only specified entry type: `Author`
+- Appearance
+  - Show "Create new entries": `No`
+  - Show "Link existing entries": `Yes`
+
+#### Tags
+
+- Settings
+  - `Many references`
+
+
 ## Category
 
 カテゴリーを管理するContent Modelです。
