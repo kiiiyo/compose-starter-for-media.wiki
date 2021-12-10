@@ -29,7 +29,7 @@
 ### Management API tokenの発行
 
 - メニューの Settings > API Keys > Content management tokens に移動する
-- `Generate personal token` を選択し、`Token name` に任意の名称を入力し、`Generate` を選択するとアクセストークンが発行されます。
+- `Generate personal token` を選択し、`Token name` に任意の名称(例:space-name-management-token)を入力し、`Generate` を選択するとアクセストークンが発行されます。
 - `環境変数(.env等)`に`NEXT_PUBLIC_CONTENTFUL_MANAGEMENT_API_ACCESS_TOKEN` として 発行された
 アクセストークンの値を設定する
 
