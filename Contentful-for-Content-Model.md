@@ -96,23 +96,69 @@ Contentful の Content Model の設定方法を以下に記載します。
 
 カテゴリーを管理するContent Modelです。
 
-### Settings
+### Model Type
 
-- `Name`: `Category`
-- `Api Identifier`: `category`
+- Name: `Category`
+- Api Identifier: `category`
 
 ### Fields
+
+|Field Type|Field Name|Field ID| Description|
+|---|---|---|---|
+|Text(Short)|Name|`name`|---|
+|Text(Short)|Slug|`slug`|---|
+|Text(Long)|Description|`description`|---|
+
+### Field Settings
+
+#### Name
+
+- Validation
+   - Required field : `true`
+
+#### Slug
+
+- Validation
+   - Required field : `true`
+
+#### Description
+
+- Validation
+   - Required field : `true`
 
 ## Tag
 
 タグを管理するContent Modelです。
 
-### Settings
+### Model Type
 
-- `Name`: `Tag`
-- `Api Identifier`: `tag`
+- Name: `Tag`
+- Api Identifier: `tag`
 
 ### Fields
+
+|Field Type|Field Name|Field ID| Description|
+|---|---|---|---|
+|Text(Short)|Name|`name`|---|
+|Text(Short)|Slug|`slug`|---|
+|Text(Long)|Description|`description`|---|
+
+### Field Settings
+
+#### Name
+
+- Validation
+   - Required field : `true`
+
+#### Slug
+
+- Validation
+   - Required field : `true`
+
+#### Description
+
+- Validation
+   - Required field : `true`
 
 ## Author
 
