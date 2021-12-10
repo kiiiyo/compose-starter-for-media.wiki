@@ -7,6 +7,12 @@
 - Workflow
 - Example app
 
+## API Keys
+
+### Contentful
+
+### Algolia
+
 ## Environment Variables
 
 - NEXT_PUBLIC_CONTENTFUL_ENVIRONMENT
