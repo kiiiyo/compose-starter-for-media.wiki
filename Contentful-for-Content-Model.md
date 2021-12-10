@@ -16,6 +16,9 @@ Contentful の Content Model の設定方法を以下に記載します。
 
 投稿を管理するContent Modelです。
 
+
+### Settings
+
 - `Name`: `Post`
 - `Api Identifier`: `post`
 
@@ -25,11 +28,21 @@ Contentful の Content Model の設定方法を以下に記載します。
 
 カテゴリーを管理するContent Modelです。
 
+### Settings
+
+- `Name`: `Category`
+- `Api Identifier`: `category`
+
 ### Fields
 
 ## Tag
 
 タグを管理するContent Modelです。
+
+### Settings
+
+- `Name`: `Tag`
+- `Api Identifier`: `tag`
 
 ### Fields
 
@@ -37,5 +50,10 @@ Contentful の Content Model の設定方法を以下に記載します。
 
 投稿者を管理するContent Modelです。
 
+
+### Settings
+
+- `Name`: `Author`
+- `Api Identifier`: `author`
 
 ### Fields
