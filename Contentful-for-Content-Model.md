@@ -26,12 +26,14 @@ Contentful の Content Model の設定方法を以下に記載します。
 
 |Field Type|Field Name|Field ID| Description|
 |---|---|---|---|
-|---|Title|`title`|---|
-|---|Slug|`slug`|---|
-|---|Description|`description`|---|
-|---|Content|`content`|---|
-|---|Image|`image`|---|
-|---|Image|`image`|---|
+|Text(Short)|Title|`title`|---|
+|Text(Short)|Slug|`slug`|---|
+|Text(Long)|Description|`description`|---|
+|Rech Text|Content|`content`|---|
+|Media|Image|`image`|---|
+|Reference|Authors|`authors`|---|
+|Reference|Categories|`categories`|---|
+|Reference|Tags|`tags`|---|
 
 #### Title
 
