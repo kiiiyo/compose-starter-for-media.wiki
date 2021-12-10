@@ -24,6 +24,10 @@ Contentful の Content Model の設定方法を以下に記載します。
 
 ### Fields
 
+- ``
+
+#### Title
+
 ## Category
 
 カテゴリーを管理するContent Modelです。
