@@ -13,10 +13,8 @@
 - [入門者は基礎からしっかり理解Next.jsの基本(React)](https://reffect.co.jp/react/next-js)
 - [Next.jsでページ共通の処理をする（useEffectを使う例）](https://zenn.dev/catnose99/articles/2169dae14b58b6)
 - [SSGのページでreact-fontawesomeのアイコンが一瞬でかく表示されてしまう](https://sunday-morning.app/posts/2020-11-28-ssg-react-fontawesome-big)
-- [Contentfulの記事をAlgoliaのインデックスに登録する](https://sunday-morning.app/posts/2021-03-27-generate-contentful-algolia-index)
 - [Next.js + Algoliaで全文検索UIを実装する](https://sunday-morning.app/posts/2021-03-28-next-js-algolia-search-ui)
-- [Next.js+Contentfulを使用したSPAブログを４日間で作成した話](https://creativemgk.com/posts/code/next-contentful-blog)
-- [[HeadlessCMS] contentful でエントリーを取得する色んなクエリ](https://qiita.com/ryo620org/items/8703e20b7ce82ab46f66#%E3%83%9A%E3%83%BC%E3%82%B8%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%8F%96%E5%BE%97%E6%95%B0%E5%88%B6%E9%99%90%E3%81%A8%E3%82%AA%E3%83%95%E3%82%BB%E3%83%83%E3%83%88%E6%A9%9F%E8%83%BD/)
+- [Next.jsのAppとDocumentとページはどんな順序で実行されるのか調べてみた](https://tech.commmune.jp/entry/2021/02/22/125610)
 
 
 ## Tailwind CSS
@@ -29,6 +27,13 @@
 - [TailwindTemplates](https://tailwindtemplates.io/)
 - [Tailwind UI](https://tailwindui.com/)
 - [Tailwind Components](https://tailwindcomponents.com/)
+
+## Contentful
+
+- [Contentfulの記事をAlgoliaのインデックスに登録する](https://sunday-morning.app/posts/2021-03-27-generate-contentful-algolia-index)
+- [Next.js+Contentfulを使用したSPAブログを４日間で作成した話](https://creativemgk.com/posts/code/next-contentful-blog)
+- [[HeadlessCMS] contentful でエントリーを取得する色んなクエリ](https://qiita.com/ryo620org/items/8703e20b7ce82ab46f66#%E3%83%9A%E3%83%BC%E3%82%B8%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%8F%96%E5%BE%97%E6%95%B0%E5%88%B6%E9%99%90%E3%81%A8%E3%82%AA%E3%83%95%E3%82%BB%E3%83%83%E3%83%88%E6%A9%9F%E8%83%BD/)
+
 
 ### Misc
 
