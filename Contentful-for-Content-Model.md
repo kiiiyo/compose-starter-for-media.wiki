@@ -39,21 +39,27 @@ Contentful の Content Model の設定方法を以下に記載します。
 
 #### Title
 - Validation
+ - Required field : `true`
 
 #### Slug
 - Validation
+ - Required field : `true`
 
 #### Description
 
 - Validation
+ - Required field : `false`
 
 #### Content
 
+
 - Validation
+ - Required field : `false`
 
 #### image
 
 - Validation
+ - Required field : `false`
 
 #### Authors
 
