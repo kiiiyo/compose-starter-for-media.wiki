@@ -2,11 +2,11 @@
 
 ## Contentful 
 
-1.Localesの設定
-2.Environmentsの確認
-3.API Keysの確認
-4.Management API tokenの発行
-5.型の定義ファイルを作成する
+1. Localesの設定
+2. Environmentsの確認
+3. API Keysの確認
+4. Management API tokenの発行
+5. 型の定義ファイルを作成する
 
 ### Localesの設定
 
