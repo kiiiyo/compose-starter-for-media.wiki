@@ -17,7 +17,7 @@ Contentful の Content Model の設定方法を以下に記載します。
 投稿を管理するContent Modelです。
 
 
-### Settings
+### Model Type
 
 - `Name`: `Post`
 - `Api Identifier`: `post`
@@ -35,28 +35,36 @@ Contentful の Content Model の設定方法を以下に記載します。
 |Reference|Categories|`categories`|---|
 |Reference|Tags|`tags`|---|
 
+### Field Settings
+
 #### Title
 
 #### Authors
 
-- Settings
-  - `One reference`
-
-#### Categories
-
-- Reference Type
-  - `One reference`
+- Reference Type: `One reference`
 - Validation
   - Accept only specified entry type: `Author`
 - Appearance
   - Show "Create new entries": `No`
   - Show "Link existing entries": `Yes`
 
+#### Categories
+
+- Reference Type: `One reference`
+- Validation
+  - Accept only specified entry type: `Category`
+- Appearance
+  - Show "Create new entries": `No`
+  - Show "Link existing entries": `Yes`
+
 #### Tags
 
-- Settings
-  - `Many references`
-
+- Reference Type: `Many references`
+- Validation
+  - Accept only specified entry type: `Tag`
+- Appearance
+  - Show "Create new entries": `No`
+  - Show "Link existing entries": `Yes`
 
 ## Category
 
