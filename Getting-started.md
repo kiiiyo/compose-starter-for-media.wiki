@@ -22,12 +22,16 @@
 
 ### API Keysの確認
 
-- メニューの Settings > API Keys に移動する
+- メニューの Settings > API Keys > Content delivery / preview tokens に移動する
 - `環境変数(.env等)`に`NEXT_PUBLIC_CONTENTFUL_SPACE_ID` として `Space ID`の値を設定する
 - `環境変数(.env等)`に`NEXT_PUBLIC_DELIVERY_ACCESS_TOKEN` として `Content Delivery API - access token`の値を設定する
 
 ### Management API tokenの発行
 
-- `.env`の `CONTENTFUL_MANAGEMENT_API_ACCESS_TOKEN`:
+- メニューの Settings > API Keys > Content management tokens に移動する
+- `Generate personal token` を選択し、`Token name` に任意の名称を入力し、`Generate` を選択するとアクセストークンが発行されます。
+- `環境変数(.env等)`に`NEXT_PUBLIC_CONTENTFUL_MANAGEMENT_API_ACCESS_TOKEN` として 発行された
+アクセストークンの値を設定する
+
 
 ### 型の定義ファイルを作成する
