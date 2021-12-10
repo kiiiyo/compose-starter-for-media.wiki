@@ -1,6 +1,7 @@
-## Getting Started
-
 ## Product
+
+- Overview
+- Getting Started
 
 ## Reference
 
