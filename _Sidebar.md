@@ -1,7 +1,7 @@
 ## Product
 
 - Overview
-- Getting Started
+- [Getting Started](https://github.com/kiiiyo/compose-starter-for-media/wiki/Product-Getting-Start)
 
 ## Reference
 
