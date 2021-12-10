@@ -1,8 +1,8 @@
-### [:house: Home](https://github.com/kiiiyo/starter-template-for-media/wiki)
+## Getting Started
 
-### Product
+## Product
 
-### [:bulb: Reference](https://github.com/kiiiyo/starter-template-for-media/wiki/Reference)
+## [Reference](https://github.com/kiiiyo/starter-template-for-media/wiki/Reference)
 
 - [Next.js]()
 - [Next.js]()
