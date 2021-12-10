@@ -15,6 +15,7 @@
 - [SSGのページでreact-fontawesomeのアイコンが一瞬でかく表示されてしまう](https://sunday-morning.app/posts/2020-11-28-ssg-react-fontawesome-big)
 - [Next.js + Algoliaで全文検索UIを実装する](https://sunday-morning.app/posts/2021-03-28-next-js-algolia-search-ui)
 - [Next.jsのAppとDocumentとページはどんな順序で実行されるのか調べてみた](https://tech.commmune.jp/entry/2021/02/22/125610)
+- [[Next] API Routesのreq, resの型について](https://zenn.dev/eitches/articles/2021-0719-api-routes-http-request-type)
 
 
 ## Tailwind CSS
