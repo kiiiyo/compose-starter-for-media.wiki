@@ -38,6 +38,22 @@ Contentful の Content Model の設定方法を以下に記載します。
 ### Field Settings
 
 #### Title
+- Validation
+
+### Slug
+- Validation
+
+### Description
+
+- Validation
+
+### Content
+
+- Validation
+
+### image
+
+- Validation
 
 #### Authors
 
