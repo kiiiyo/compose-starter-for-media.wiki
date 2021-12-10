@@ -4,7 +4,7 @@ Contentful の Content Model の設定方法を以下に記載します。
 
 ## Content Models
 
-本アプリケーションでは以下のContent Modelの利用します。
+本アプリケーションでは以下のContent Modelを利用します。
 
 - Post
 - Category
