@@ -19,8 +19,8 @@ Contentful の Content Model の設定方法を以下に記載します。
 
 ### Model Type
 
-- `Name`: `Post`
-- `Api Identifier`: `post`
+- Name: `Post`
+- Api Identifier: `post`
 
 ### Fields
 
