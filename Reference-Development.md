@@ -1,5 +1,9 @@
 # Overview
 
+## Vercel
+
+- [Vercelのプレビューデプロイで特定のブランチ以外を無視する] (https://zenn.dev/catnose99/articles/b37104fc7ef214)
+
 ## Next.js
 
 ### Github
