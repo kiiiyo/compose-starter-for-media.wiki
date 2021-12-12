@@ -6,6 +6,10 @@
 
 ## Next.js
 
+### Youtueb
+
+- [Let's build Google 2.0 with Tailwind CSS & NEXT.JS! (Responsive, SSR React, Pagination)](https://www.youtube.com/watch?v=24xpTmaPOdY)
+
 ### Github
 
 - [whitep4nth3r/nextjs-contentful-blog-starter](https://github.com/whitep4nth3r/nextjs-contentful-blog-starter)
