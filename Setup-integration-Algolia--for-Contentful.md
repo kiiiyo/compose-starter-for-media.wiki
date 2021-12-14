@@ -32,21 +32,19 @@ Content modelを定義する、今回は記事を想定するため以下とし�
 
 ### Webhookの設定
 
-1. メニューから Settings > webhookを選択
-2. webhook ページの WEBHOOK TEMPLATES > See all 18 Templates から Algoliaを選択する
-  - `Algolia Application ID` に Algoliaの`Application ID`を指定
-  - `Index name` に Contentfulの `content type`のモデル名称を指定
-  - `API Key` に Algoliaの `Admin API Key` を指定
-3. Webhook: Algolia - Index entries
-  - Webhook settings > Filters > Add filter
-    - Content Type ID > Equal > `post`
-4. Webhook: Algolia - Delete unpublished entries
-  - Webhook settings > Filters > Add filter
-    - Content Type ID > Equal > `post`
+#### 1. メニューから Settings > webhookを選択
+#### 2. webhook ページの WEBHOOK TEMPLATES > See all 18 Templates から Algoliaを選択する
 
-### Put Payload の設定を変更する
+- `Algolia Application ID` に Algoliaの`Application ID`を指定
+- `Index name` に Contentfulの `content type`のモデル名称を指定
+- `API Key` に Algoliaの `Admin API Key` を指定
 
-- `Customize the webhook payload` を選択し以下を指定する
+#### 3. Webhook: Algolia - Index entries
+
+- Webhook settings > Filters > Add filter
+  - Content Type ID > Equal > `post`
+- Webhook settings > Payload 
+  - `Customize the webhook payload` を選択し以下を指定する
 
 ```
 {
@@ -56,6 +54,15 @@ Content modelを定義する、今回は記事を想定するため以下とし�
   "description": "{ /payload/fields/description }"
 }
 ```
+
+
+#### 4. Webhook: Algolia - Delete unpublished entries
+
+- Webhook settings > Filters > Add filter
+  - Content Type ID > Equal > `post`
+- Webhook settings > Payload 
+  - Default のまま
+
 
 
 ## Note
