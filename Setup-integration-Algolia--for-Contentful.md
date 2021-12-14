@@ -53,8 +53,7 @@ Content modelを定義する、今回は記事を想定するため以下とし�
   "objectID": "{ /payload/sys/id }",
   "title": "{ /payload/fields/title }",
   "slug": "{ /payload/fields/slug }",
-  "description": "{ /payload/fields/description }",
-  "content": "{ /payload/fields/content }"
+  "description": "{ /payload/fields/description }"
 }
 ```
 
