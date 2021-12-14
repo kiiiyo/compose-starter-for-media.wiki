@@ -44,6 +44,21 @@ Content modelを定義する、今回は記事を想定するため以下とし�
   - Webhook settings > Filters > Add filter
     - Content Type ID > Equal > `post`
 
+### Put Payload の設定を変更する
+
+- `Customize the webhook payload` を選択し以下を指定する
+
+```
+{
+  "objectID": "{ /payload/sys/id }",
+  "title": "{ /payload/fields/title }",
+  "slug": "{ /payload/fields/slug }",
+  "description": "{ /payload/fields/description }",
+  "content": "{ /payload/fields/content }"
+}
+```
+
+
 ## Note
 
 - [Webhook ∙ Developed by Contentful](https://www.contentful.com/marketplace/webhook/algolia/)
