@@ -9,3 +9,8 @@ Welcome to the starter-template-for-media wiki!
 ## CI 
 
 - https://vercel.com/dashboard
+
+
+## Misc
+
+- [Udemy メディア](https://udemy.benesse.co.jp/)
